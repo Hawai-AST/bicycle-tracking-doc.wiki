@@ -1,0 +1,1 @@
+Um die Applikation zu builden wird Gradle verwendet. Es sollte vorgegeben Tasks genutzt werden um die Applikation zu builden, testen und das Erstellen des Artifacts.

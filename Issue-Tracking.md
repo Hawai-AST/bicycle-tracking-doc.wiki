@@ -1,0 +1,1 @@
+Issue Tracking wird nicht auf Github, sondern auf einer eigenen YouTrack Instanz vollzogen um unter anderem das Management der Issues über Kanban abzuwickeln.
