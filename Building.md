@@ -4,7 +4,7 @@ Um die Applikation zu builden wird Gradle verwendet. Es sollte vorgegeben Tasks 
 Gradle:
 ```groovy
 dependencies {
-    <group> group: <group_id>, name: <artifact> [, version: <version>]
+    compile group: <group_id>, name: <artifact> [, version: <version>]
     ...
 }
 ```
